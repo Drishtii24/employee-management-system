@@ -114,7 +114,3 @@ The app will be available at `http://localhost:5173` (default Vite port).
 
 - This is a **frontend-only** project — all data is stored in the browser's `localStorage`, so data will reset if storage is cleared.
 - Built as a learning/demo project to practice React state management, Context API, and Tailwind CSS.
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
